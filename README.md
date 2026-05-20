@@ -59,4 +59,5 @@ java --enable-preview -cp bin ie.atu.sw.Runner
 
 - Package: `ie.atu.sw`
 - Follows high cohesion / loose coupling principles
-```
+
+> ⚠️ **Note:** No generative AI was used in this assignment.
