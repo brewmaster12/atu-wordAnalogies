@@ -59,6 +59,4 @@ java --enable-preview -cp bin ie.atu.sw.Runner
 
 - Package: `ie.atu.sw`
 - Follows high cohesion / loose coupling principles
-- UML class diagram provided (`design.png`)
-- Fully JavaDoc'd source
 ```
